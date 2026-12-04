@@ -1,0 +1,190 @@
+/* Палітра в стилі мінімалізм: молочний, білий та графітово-сірий */
+:root {
+    --bg-color: #f7f5f0;          /* Теплий молочний фон */
+    --card-bg: #ffffff;           /* Чисто-біла картка */
+    --text-main: #27272a;         /* Глибокий темно-сірий для основного тексту */
+    --text-muted: #71717a;        /* Спокійний середньо-сірий для описів */
+    --accent: #3f3f46;            /* Графітовий акцент */
+    --tag-bg: #f4f4f5;            /* Світло-сірий фон для тегів і карток */
+    --border-color: #e4e4e7;      /* Тонка сіра рамка */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Головна картка */
+.card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    max-width: 580px;
+    width: 100%;
+    padding: 44px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+/* Профіль */
+.profile {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.avatar {
+    width: 76px;
+    height: 76px;
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin: 0 auto 16px;
+}
+
+.badge {
+    display: inline-block;
+    background: var(--tag-bg);
+    color: var(--text-muted);
+    border: 1px solid var(--border-color);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 12px;
+    letter-spacing: -0.025em;
+}
+
+.bio {
+    color: var(--text-muted);
+    font-size: 0.98rem;
+}
+
+/* Заголовки секцій */
+h2 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+    font-weight: 600;
+}
+
+/* Теги інтересів */
+.interests {
+    margin-bottom: 32px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    padding: 7px 14px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.tag:hover {
+    background: var(--tag-bg);
+    border-color: #a1a1aa;
+}
+
+/* Список сайтів */
+.links-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    padding: 16px 20px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--text-main);
+    transition: all 0.2s ease;
+}
+
+.link-card:hover {
+    background: var(--card-bg);
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.link-info h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 3px;
+    color: var(--text-main);
+}
+
+.link-info p {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+.arrow {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    margin-left: 16px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.link-card:hover .arrow {
+    color: var(--text-main);
+    transform: translate(2px, -2px);
+}
+
+/* Підвал */
+footer {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+}
+
+/* Адаптивність для телефонів */
+@media (max-width: 480px) {
+    .card {
+        padding: 26px;
+    }
+    h1 {
+        font-size: 1.55rem;
+    }
+}
